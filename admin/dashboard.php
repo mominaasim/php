@@ -1,0 +1,76 @@
+<?php
+// Prevent direct access issues
+include_once __DIR__ . '/../inc/admin/main.php';
+?>
+
+<!-- ================= CONTENT START ================= -->
+
+<div class="container-xxl flex-grow-1 container-p-y">
+
+  <div class="row">
+    <div class="col-lg-8 mb-4 order-0">
+      <div class="card">
+        <div class="d-flex align-items-end row">
+          <div class="col-sm-7">
+            <div class="card-body">
+              <h5 class="card-title text-primary">Congratulations John! 🎉</h5>
+              <p class="mb-4">
+                You have done <span class="fw-bold">72%</span> more sales today.
+                Check your new badge in your profile.
+              </p>
+              <a href="javascript:void(0);" class="btn btn-sm btn-outline-primary">View Badges</a>
+            </div>
+          </div>
+          <div class="col-sm-5 text-center text-sm-left">
+            <div class="card-body pb-0 px-0 px-md-4">
+              <img
+                src="../assets/admin/img/illustrations/man-with-laptop-light.png"
+                height="140"
+                alt="User Badge"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROFIT CARD -->
+    <div class="col-lg-4 col-md-4 order-1">
+      <div class="row">
+        <div class="col-lg-6 col-md-12 col-6 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <span class="fw-semibold d-block mb-1">Profit</span>
+              <h3 class="card-title mb-2">$12,628</h3>
+              <small class="text-success fw-semibold">
+                <i class="bx bx-up-arrow-alt"></i> +72.80%
+              </small>
+            </div>
+          </div>
+        </div>
+
+        <!-- SALES CARD -->
+        <div class="col-lg-6 col-md-12 col-6 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <span>Sales</span>
+              <h3 class="card-title mb-1">$4,679</h3>
+              <small class="text-success fw-semibold">
+                <i class="bx bx-up-arrow-alt"></i> +28.42%
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MORE DASHBOARD CONTENT (UNCHANGED & VALID HTML) -->
+
+</div>
+
+<!-- ================= CONTENT END ================= -->
+
+<?php
+include_once __DIR__ . '/../inc/admin/footer.php';
+?>
